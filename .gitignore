@@ -1,0 +1,14 @@
+# Игнорируемые данные и локальные артефакты
+AGENTS.md
+STUDY_GUIDE.*
+*.pdf
+data/
+*.wav
+*.mp3
+*.flac
+checkpoints/
+models/
+wandb/
+.ipynb_checkpoints/
+__pycache__/
+.env
